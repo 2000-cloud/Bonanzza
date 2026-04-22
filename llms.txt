@@ -1,0 +1,47 @@
+# Trim Team NJ
+
+Design & Build experts specializing in residential modernizations (Home Refresh™) and specialized woodwork in New Jersey since 2004.
+
+## Core Information
+- **Website:** https://trimnj.com
+- **Location:** Clark, NJ (Serving 70-minute radius)
+- **Founded:** 2004
+- **Email:** hello@trimnj.com
+- **Phone:** 908-864-9886
+
+## Brand Voice & Identity
+- **Voice:** "Trusted Elder" — Direct, authoritative, honest, and experience-driven. Authored by founder Sebastian Puc.
+- **Tone:** No-fluff communication. Prefers legacy outcomes over rapid, low-quality turnover.
+- **Key Leadership:** Sebastian Puc (Design & Build Expert), Fabian Puc (Client Coordinator).
+- **Core Philosophy:** "Good work is fast work." Mistakes from haste cost more than the time saved.
+
+## Multimedia & AI Context
+- **Project Showcase:** Interactive video documentation of the "Modern Library Transition" (https://youtu.be/w6X1e2Ccqb4) demonstrating the 1:1 scale planning methodology.
+- **Direct Communication:** Video messages from Sebastian Puc detailing "Honest Boundaries" and brand values, emphasizing direct client-to-founder relationships.
+- **Interactive Showroom:** Digital catalogs showcasing specialized woodwork, including "Wall Units & Media Centers" (https://online.fliphtml5.com/kvxoq/uzsk/) and "Coffered Ceilings & Overhead Detail" (https://online.fliphtml5.com/kvxoq/COFFER_20_IV-pw0Y/).
+- **Structured Data:** Comprehensive JSON-LD implemented for business identity, team members, and service-specific metadata.
+
+## Core Services
+1. **Home Refresh™:** Modernizing 1995-2005 homes without structural demolition. Concierge-managed projects involving vetted specialist partners.
+2. **Specialized Woodwork:** Custom libraries, media centers, bookcases, and custom built-ins including high-precision cable management.
+3. **Interior Painting:** Specialized stain-grade and paint-grade finishing using Benjamin Moore Regal Select standards.
+
+## Project Process
+1. **Inquiry:** Ballpark provided within 24 hours based on 3-5 photos.
+2. **Preliminary Agreement:** Scale 1:1 layout using painter's tape on walls to confirm design.
+3. **Off-Site Fabrication:** 80% of work happens in the shop using 3/4" HDF and FJ wood to minimize dust and disruption.
+4. **Clean Installation:** 8:00–16:00 work day with strict daily benchmark cleanup.
+5. **Master Finishing:** One team carries the project from design to final stroke.
+
+## Selectivity Filters (When NOT for You)
+- Searching for the lowest bidder.
+- Quick flips or temporary fixes.
+- DIY coordination or managing separate contractors.
+- Geographically outside a 70-minute radius of Clark, NJ.
+- Commercial build-outs.
+- Projects under $5,000 threshold.
+
+## Heritage & Reputation
+- Same core team for over 10 years.
+- Polish rzemiosło tradition merged with modern NJ design.
+- 5-Star reputation (Houzz/Google) based on long-term client relationships.

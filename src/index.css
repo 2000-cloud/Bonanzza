@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-brand-cream: #F3EFE6;
+  --color-brand-orange: #EB5E28; /* Updated more vibrant orange from 2025 branding */
+  --color-brand-charcoal: #1A1A1A;
+  --color-brand-gray: #4A4A4A;
+  --color-brand-line: rgba(26, 26, 26, 0.15);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-cream text-brand-charcoal font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold tracking-tighter leading-none;
+  }
+}
+
+.border-main {
+  @apply border border-brand-charcoal;
+}
+
+.border-line {
+  @apply border-brand-line;
+}
+
+.letter-spaced {
+  @apply tracking-[0.2em];
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom Utilities for the "Trusted Elder" Voice */
+.sebastian-quote::before {
+  content: "—";
+  @apply mr-2 opacity-50;
+}
+
+/* Flipbook Styles */
+.flipbook-container {
+  position: relative;
+  padding-top: max(60%, 324px);
+  width: 100%;
+  height: 0;
+}
+
+.flipbook-iframe {
+  position: absolute;
+  border: none;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+}
